@@ -18,8 +18,10 @@ actual color → image matching.
 Tested on Python 3.10+.
 
 ```bash
-pip install -r requirements.txt
-playwright install chromium
+python3 -m venv .venv #create virtualenv if not created
+source .venv/bin/activate #activate virtualenv
+pip install -r requirements.txt #install requirements
+playwright install chromium #install chromium
 ```
 
 Configure the OpenRouter API key (any one of these works):
